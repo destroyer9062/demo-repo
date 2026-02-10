@@ -1,0 +1,5 @@
+privatekey
+root
+yp
+*.pub
+wg0.conf
